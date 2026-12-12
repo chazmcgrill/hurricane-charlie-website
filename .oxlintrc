@@ -1,9 +1,0 @@
-{
-    "$schema": "./node_modules/oxlint/configuration_schema.json",
-    "plugins": [
-        "nextjs"
-    ],
-    "extends": [
-        "./node_modules/@ogs-gmbh/oxlint-presets/nextjs-recommended.json"
-    ]
-}
