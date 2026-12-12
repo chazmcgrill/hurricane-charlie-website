@@ -29,7 +29,8 @@
         "check-types": "npx tsc --noEmit",
         "dev": "next dev",
         "format": "npm run prettier -- --write",
-        "lint": "eslint .",
+        "lint": "oxlint",
+        "lint:fix": "oxlint --fix",
         "prepare": "husky install",
         "prettier": "prettier --ignore-path .gitignore --ignore-path .prettierignore \"**/*.+(js|json|ts|tsx)\"",
         "start": "next start",
@@ -51,6 +52,7 @@
         "eslint": "^9.39.5",
         "eslint-config-next": "^16.4.6",
         "husky": "^9.1.7",
+        "oxlint": "^1.97.0",
         "prettier": "^3.10.1",
         "sass": "^1.108.2",
         "typescript": "^6.0.3"
